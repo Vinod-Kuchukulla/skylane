@@ -1,6 +1,6 @@
-FROM node:24-alpine
+FROM node
 WORKDIR /app
-COPY package.json package-lock.json server.js ./
+COPY package.json package-lock.json server.js .
 COPY public/ ./public/
 ENV HOST=0.0.0.0 PORT=3000
 USER node
